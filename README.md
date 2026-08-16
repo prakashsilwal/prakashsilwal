@@ -21,6 +21,7 @@ I'm currently pursuing an **M.S. in Data Science at Carolina University**, where
 
 - 🔭 Currently building a reproducible ETL/feature-engineering framework for CDC surveillance data on a Medallion Lakehouse architecture
 - 🌱 Deep in machine learning applied to public health outcomes — clustering, time series forecasting, classification
+- 🤖 Exploring LLM-powered systems — RAG pipelines and agentic AI workflows using Claude and ChatGPT
 - 📝 Published researcher — see Flagship Projects below
 - ⚡ Fun fact: former Taekwondo instructor — discipline transfers well to debugging pipelines at 2am
 
@@ -42,6 +43,11 @@ I'm currently pursuing an **M.S. in Data Science at Carolina University**, where
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic_AI-6E56CF?style=for-the-badge" />
 </p>
 
 ---
