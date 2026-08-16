@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prakashsilwal" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/prakash-silwal-382ps/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="https://prakashsilwal.github.io/brfss-inactivity-2024" target="_blank"><img src="https://img.shields.io/badge/Research-BRFSS%20Study-2E9EF7?style=flat" /></a>
   <a href="https://doi.org/10.5281/zenodo.19310816" target="_blank"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19310816-blue?style=flat" /></a>
 </p>
